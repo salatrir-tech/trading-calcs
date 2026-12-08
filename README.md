@@ -1,15 +1,17 @@
 # Trading Calculators
 
-BETA. Free host may sleep (about 1 min cold start). Position size, pip value, margin, risk/reward and P&L arithmetic. No market data, no signals, no advice. Form 4 and 13F are not included.
+BETA. Arithmetic only: position size from account risk, pip value, margin, risk/reward with break-even win rate, and P&L with fees. All prices and rates are your inputs. No market data, no signals, no advice. Spread, slippage and gaps are not included; lots are rounded down to your lot step.
 
 ## Endpoints
-- GET /health: Health check
-- POST /v1/position-size: Position size from risk
-- POST /v1/pip-value: Pip value
-- POST /v1/margin: Margin required
-- POST /v1/risk-reward: Risk/reward and expectancy
-- POST /v1/pnl: Profit and loss
+- `POST /v1/position-size`
+- `POST /v1/pip-value`
+- `POST /v1/margin`
+- `POST /v1/risk-reward`
+- `POST /v1/pnl`
+- `GET /health`
 
-Run: `npm install && npm test && npm start`. Set RAPIDAPI_PROXY_SECRET in production.
+Free web calculators exist for the same formulas; this service is for use inside your own app.
 
-MIT license.
+Hosted version on RapidAPI (free plan): https://rapidapi.com/salatrirtech/api/trading-calculators . The free host may sleep (about 1 min cold start).
+
+Run: `npm install && npm test && npm start`. Set RAPIDAPI_PROXY_SECRET in production. MIT license.
